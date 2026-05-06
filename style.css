@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --navy-blue: #002D62;
+    --light-grey: #f4f7f6;
+    --white: #ffffff;
+}
+
+/* Utility & Nav */
+.utility-bar {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-size: 28px; font-weight: bold; color: var(--navy-blue); }
+.nav-links { list-style: none; display: flex; gap: 25px; }
+.nav-links a { text-decoration: none; color: var(--navy-blue); font-weight: 600; }
+
+/* About Section */
+.about-container { padding: 80px 50px; display: flex; justify-content: center; }
+.about-content { display: flex; align-items: center; max-width: 1200px; gap: 60px; }
+.about-image img { width: 100%; max-width: 500px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+.about-text h2 { color: var(--navy-blue); font-size: 3rem; margin-bottom: 20px; }
+
+/* Vision & Mission */
+.vm-container { display: flex; justify-content: center; gap: 40px; max-width: 1100px; margin: 0 auto; }
+.vm-box { flex: 1; background: var(--white); padding: 35px; border-radius: 15px; border-left: 5px solid var(--navy-blue); box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+
+/* Grid Sections */
+.content-section { padding: 80px 50px; text-align: center; }
+.grey-bg { background-color: var(--light-grey); }
+.grid-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; }
+.card { background: var(--white); border-top: 5px solid var(--navy-blue); padding: 30px; width: 300px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: left; }
+
+/* Form Styling */
+.contact-form-container { 
+    max-width: 800px; /* Increased from 600px to make it wider */
+    margin: 0 auto; 
+    background: #fff; 
+    padding: 50px; /* More internal padding for a bigger look */
+    border-radius: 15px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    text-align: left; 
+}
+
+.form-group { 
+    margin-bottom: 25px; /* More space between rows */
+}
+
+.form-group label { 
+    display: block; 
+    font-weight: bold; 
+    margin-bottom: 10px; 
+    color: var(--navy-blue); 
+    font-size: 1.1rem; /* Slightly bigger labels */
+}
+
+.form-group input, 
+.form-group textarea { 
+    width: 100%; /* This makes them fill the width of the container */
+    padding: 15px; /* This makes the boxes "longer/taller" vertically */
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    font-size: 1.1rem; /* Bigger text inside the boxes */
+    font-family: inherit;
+}
+
+/* Specifically making the message box longer */
+.form-group textarea {
+    min-height: 200px; /* Ensures the message box is tall by default */
+    resize: vertical; /* Allows user to drag it longer if they want */
+}
+
+.submit-btn { 
+    background: var(--navy-blue); 
+    color: white; 
+    padding: 18px; /* Bigger button */
+    border: none; 
+    border-radius: 8px; 
+    width: 100%; 
+    font-weight: bold; 
+    font-size: 1.2rem;
+    cursor: pointer; 
+    transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #004080;
+}
